@@ -1,0 +1,12 @@
+.deathglow-css button {
+  border: 2px solid;
+  border-image: linear-gradient(45deg, #ff48ff, #58ffff) 1;
+  background-color: black;
+  box-shadow:
+    inset 0px 0px 10px 2px blue,
+    0px 0px 10px 10px black;
+  color: white;
+  font-weight: 500;
+  padding: 10px;
+  text-align: center;
+}
